@@ -32,12 +32,12 @@ playwrightを用いて自動でテストをできるようにしました．UI�
 
 ## 技術
 
-* React
-* Vite
-* Express
-* MySQL
-* Docker
-* Monaco Editor
+- React
+- Vite
+- Express
+- MySQL
+- Docker
+- Monaco Editor
 
 ## アーキテクチャ
 
@@ -46,6 +46,10 @@ playwrightを用いて自動でテストをできるようにしました．UI�
 ## 今後
 
 26年後期の授業の中で使われる予定です．よりUIや欲しい機能などを実装していく予定です．
+
+## 授業で使われたよ(2026-11-30更新)
+
+2026年11月に授業で使われました．詳しくは[こちら](../blogs/2026-11-20/index.md)
 
 ## Screenshots
 
