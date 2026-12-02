@@ -175,3 +175,7 @@ PoEM2026のページは[こちら](https://poem2026.aegean.gr/)
 [ORCiDページ](https://orcid.org/0009-0009-4425-8808)
 
 - PoEMに採択されたことが載ってる．せっかくなので記念に置いとく．
+
+[大学のGitHubアカウント](https://github.com/a8124088)
+
+- Activityはこっちがピカピカ．
