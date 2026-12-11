@@ -54,6 +54,8 @@ playwrightを用いて自動でテストをできるようにしました．UI�
 ## Screenshots
 
 ![](../images/mindcode2/preview.png)
+ファビコン
+![](../images/mindcode2/mindcode.png)
 
 ## お小言
 
